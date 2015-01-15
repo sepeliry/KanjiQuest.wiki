@@ -5,20 +5,6 @@
 * https://code.google.com/p/python-tdl/ - vastaava kuin edellinen. Paremmalla lisenssillä!
 * http://roguesharp.wordpress.com/ - C# roguelike kirjasto. Monotuki, eli mille vaan alustalle.
 
-## Roolitus
-
-Toimenkuva | Henkilö | Kuvaus
---- | --- | ---
-**Project manager (PM)** | N.N. | Pitää pelin tekemisen oikeilla raiteillaan. Ei puutu yksityiskohtiin vaan auttaa ja mahdollistaa. Kohdentaa resursseja ym.
-**Ohjelmistoarkkitehti (SWA)**  | N.N. | Pelin rakenne ja koodin korkean tason suunnittelu
-**Koodari 1 (senior) (C1)** | N.N. | Pelimoottorin käyttö ja laajentaminen, tekoäly, lyhimmät polut
-**Koodari 2 (junior) (C2)** | N.N. | Käyttöliittymä ja toimintojen toteutus
-**Koorari 3 (junior) (C3)** | N.N. | Sisältöjen lataus, sisältögeneraattorit ja -editorit
-**Tekninen kirjoittaja/Viestijä (PR)** | N.N. | Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä (viikkokatsaukset) ja ulkopuolelle (some). 
-**Sisällöntuottaja 1 (W1)** | N.N. | Vastuu pelihahmoista ja dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
-**Sisällöntuottaja 2 (W2)** | N.N. | Vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista, esineistä ja tarinasta. Paljon pikkutarkkaa nysväystä ja luovaa kirjoittamista.
-**Äänisuunnittelija (SD)** | N.N. | Äänitehosteet ja taustamusiikki.
-
 ## Vaiheet
 **HUOM! Siirretty KanjiQuest repositoryn issueträkkeriin**
 https://github.com/sepeliry/KanjiQuest/issues
