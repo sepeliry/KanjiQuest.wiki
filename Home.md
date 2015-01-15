@@ -4,7 +4,8 @@
 
 Peli on tarkoitus toteuttaa kerhon voimin keväällä 2015. Kaikki voivat osallistua, osaamistasosta riippumatta. Pelin hauskuus ja voima on paljolti siinä millaista sisältöä pelissä on - ei niinkään siinä miltä se näyttää. Siksi erityisesti sisällöntuotantoon, ideointiin yms. "pehmoisempiin" pelikehityksen osa-alueisiin kannattaa panostaa. Tähän wikiin pyritään kokoamaan kaikki peliin, sen tekemiseen ja tekemisen tilaan liittyvä tietous. Tutustu siis näihin sivuihin huolella ja jos saat hyviä ideoita, kirjaa ne samointein wikiin. Kiitos!
 
-Pelin toteutuksen näkökulmista on oma sivunsa: [[Toteutus]]
+* Pelin toteutuksen näkökulmista on oma sivunsa: [[Toteutus]]
+* Tehtävälista löytyy täältä: https://github.com/sepeliry/KanjiQuest/issues
 
 
 Jos haluaisit kovasti mukaan, mutta et oikein tiedä mistä kulmasta ottaa kiinni, niin ota asia rohkeasti kerholla puheeksi.
