@@ -1,45 +1,5 @@
-* **Nimi:** Hudaka Pyjama
-
-* **Persoonallisuuden erityispiirre:** Nukkumisen mestari
-
-* **Aseistus:** Nunchaku
-
-* **Pelimekaaninen erikoisuus:** Hudaka pystyy nukahtamaan taistelukentälle. Mikäli hänet viholliset herättävät hänet, Hudaka saa massiivisen vahinkobonuksen hyökkäyksiinsä joksikin aikaa.
-
-* **Sosiaalinen yhteys toiseen roniniin:** Saa moraalibonuksen, jos Yokodama pääsee hengestään. Hän mekasti koko ajan.
-
-* **Menneisyys:** Hudaka liittyi roninien seurueeseen, jotta joku sekä hyötyisi hänen kyvystään taistella että vahtisi hänen untaan. Kotikylässään hän joutui jatkuvasti torkkuessaan käytännön pilojen ja varkauksien uhriksi, joten hän päätti lähteä.* **Nimi:** Mizumaru Ichi
-
-* **Persoonallisuuden erityispiirre:** Ylpeä
-
-* **Aseistus:** Katana
-
-* **Pelimekaaninen erikoisuus:** Nopeussandaalit
-
-* **Sosiaalinen yhteys toiseen roniniin:** Ichi epäilee Kaji Midorin hyödyllisyyttä.
-
-* **Menneisyys:** Ichi on juossut aina ensimmäisenä taistelukentälle ja selvinnyt hengissä.
-* **Nimi:** Shana Hudoyama
-
-* **Persoonallisuuden erityispiirre:** Kiivaan oikeamielinen
-
-* **Aseistus:** Ninjato
-
-* **Pelimekaaninen erikoisuus:** Mikäli Shana pystyy käyttämään hetken ennen taistelua siihen, että hän julistaa vastustajat dramaattisella monologilla kurjiksi, hän saa bonusta hyökkäysnopeuteen ja vahingonsietoon.
-
-* **Sosiaalinen yhteys toiseen roniniin:** Surmannut Kesain verivihollisen kaksintaistelussa
-
-* **Menneisyys:** Shana kasvatettiin luostarissa poikkeusolosuhteiden vuoksi käyttämään miekkaa. Hän on vaeltanut runsaasti sen jälkeen pitkin valtakuntaa rankaisemassa kunniattomia, kuten ryöväreitä ja tuhopolttajia.* **Nimi:** Shizukana
-
-* **Persoonallisuuden erityispiirre:** Vaitonainen
-
-* **Aseistus:** Kaksoiswakizashit
-
-* **Pelimekaaninen erikoisuus:** Pystyy paikallaan pysyessään muuttua näkymättömäksi ohi kulkeville vihollisille, jotka eivät ole vielä nähneet häntä.
-
-* **Sosiaalinen yhteys toiseen roniniin:** Kuuntelee mielellään Buramarun juttuja
-
-* **Menneisyys:** Shizukana on elänyt vuosia metsissä viimeisen sotansa jälkeen.* **Nimi:**
+#Roninpohja
+**Nimi:**
 
 * **Persoonallisuuden erityispiirre:**
 
@@ -51,4 +11,51 @@
 
 * **Menneisyys:**
 
+# 1. ronin : Mizumaru Ichi
 
+* **Persoonallisuuden erityispiirre:** Ylpeä
+
+* **Aseistus:** Katana
+
+* **Pelimekaaninen erikoisuus:** Nopeussandaalit
+
+* **Sosiaalinen yhteys toiseen roniniin:** Ichi epäilee Kaji Midorin hyödyllisyyttä.
+
+* **Menneisyys:** Ichi on juossut aina ensimmäisenä taistelukentälle ja selvinnyt hengissä.
+
+# 2. ronin : Shizukana 
+* **Persoonallisuuden erityispiirre:** Vaitonainen
+
+* **Aseistus:** Kaksoiswakizashit
+
+* **Pelimekaaninen erikoisuus:** Pystyy paikallaan pysyessään muuttua näkymättömäksi ohi kulkeville vihollisille, jotka eivät ole vielä nähneet häntä.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kuuntelee mielellään Buramarun juttuja
+
+* **Menneisyys:** Shizukana on elänyt vuosia metsissä viimeisen sotansa jälkeen.* 
+
+
+# 3. ronin : Shana Hudoyama
+
+* **Persoonallisuuden erityispiirre:** Kiivaan oikeamielinen
+
+* **Aseistus:** Ninjato
+
+* **Pelimekaaninen erikoisuus:** Mikäli Shana pystyy käyttämään hetken ennen taistelua siihen, että hän julistaa vastustajat dramaattisella monologilla kurjiksi, hän saa bonusta hyökkäysnopeuteen ja vahingonsietoon.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Surmannut Kesain verivihollisen kaksintaistelussa
+
+* **Menneisyys:** Shana kasvatettiin luostarissa poikkeusolosuhteiden vuoksi käyttämään miekkaa. Hän on vaeltanut runsaasti sen jälkeen pitkin valtakuntaa rankaisemassa kunniattomia, kuten ryöväreitä ja tuhopolttajia.* **Nimi:** Shizukana
+
+
+# 4. ronin : Hudaka Pyjama
+
+* **Persoonallisuuden erityispiirre:** Nukkumisen mestari
+
+* **Aseistus:** Nunchaku
+
+* **Pelimekaaninen erikoisuus:** Hudaka pystyy nukahtamaan taistelukentälle. Mikäli hänet viholliset herättävät hänet, Hudaka saa massiivisen vahinkobonuksen hyökkäyksiinsä joksikin aikaa.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Saa moraalibonuksen, jos Yokodama pääsee hengestään. Hän mekasti koko ajan.
+
+* **Menneisyys:** Hudaka liittyi roninien seurueeseen, jotta joku sekä hyötyisi hänen kyvystään taistella että vahtisi hänen untaan. Kotikylässään hän joutui jatkuvasti torkkuessaan käytännön pilojen ja varkauksien uhriksi, joten hän päätti lähteä.*
