@@ -1,4 +1,19 @@
-## Kyōiku kanji Quest - Quest of the 47 Ronin
+# Kyōiku kanji Quest - Quest of the 47 Ronin
+
+## Toteutussuunnitelma
+
+Peli on tarkoitus toteuttaa kerhon voimin keväällä 2015. Kaikki voivat osallistua, osaamistasosta riippumatta. Pelin hauskuus ja voima on paljolti siinä millaista sisältöä pelissä on - ei niinkään siinä miltä se näyttää. Siksi erityisesti sisällöntuotantoon, ideointiin yms. "pehmoisempiin" pelikehityksen osa-alueisiin kannattaa panostaa. Tähän wikiin pyritään kokoamaan kaikki peliin, sen tekemiseen ja tekemisen tilaan liittyvä tietous. Tutustu siis näihin sivuihin huolella ja jos saat hyviä ideoita, kirjaa ne samointein wikiin. Kiitos!
+
+Pelin toteutuksen näkökulmista on oma sivunsa: [Toteutus]
+
+
+Jos haluaisit kovasti mukaan, mutta et oikein tiedä mistä kulmasta ottaa kiinni, niin ota asia rohkeasti kerholla puheeksi.
+
+
+
+
+## Pelin kuvaus
+
 **Pelin tiedot**: "Kyōiku kanji Quest", PC, single player (+ co-op multiplayer). Roguelike japanilaisten kanji-merkkien opiskeluun.
 
 **Pelin tarina**: Peli lainailee surutta Japanilaisia klassikoita ja pyrkii ratsastamaan japanihypellä. Esimerkiksi pelin taustatarina on mukaelma [47 roninin tarinasta](http://fi.wikipedia.org/wiki/47_r%C5%8Dninia). He lähtevät kostamaan isäntänsä surmaa ja tunkeutuvat ilkimysuprseeri Kiran kartanoon peräkanaa (tai muutama kerrallaan monenpelaajan tilassa). Kartanossa on kuitenkin kellari, joka tuntuu muuntuvan ja jatkuvan aina vain syvemmälle. Kellarissa asustaa monenlaista mörköä ja on selvää, että kaikki 47 roninia eivät selviä hengissä. Uhrauksia on tehtävä, jotta syvällä lymyilevä demonisen häijy Kira saisi ansionsa mukaan.
