@@ -73,16 +73,44 @@
 
 * **Menneisyys:** Takana liittyi joukkoon etsimään vaimoaan ja lastaan, sillä mikään taho ei halunnut auttaa häntä enää etsinnöissään.
 
-#7. Ronin
+#6. ronin
+**Nimi:** Kazuma Kuroda
+
+* **Persoonallisuuden erityispiirre:** Turhamainen
+
+* **Aseistus:** Katana
+
+* **Pelimekaaninen erikoisuus:** Peili, jolla voi sokaista vihollisen pieneksi hetkeksi.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Vähäpuheinen ja passiivinen ronin muiden seurassa. Pitää ennemmin ajatukset omana tietonaan. 
+
+* **Menneisyys:** Siskon katoaminen pelästytti perheen vanhemmat ja he pakottivat Kazuman etsimään kadonneen perheenjäsenensä.
+
+
+
+#7. ronin
 **Nimi:** Tyaka Koroko
 
 * **Persoonallisuuden erityispiirre:** Hölmöjen hyödyntäjä
 
 * **Aseistus:** Kertakäyttöesineet
 
-* **Pelimekaaninen erikoisuus:** Kertakäyttöesineet tekevät kaksinkertaista vahinkoa Korokon käyttäminä
+* **Pelimekaaninen erikoisuus:** Kertakäyttöesineet tekevät kaksinkertaista vahinkoa Korokon käyttäminä, Korokolle ilmestyy satunnaisin aikavälein uusia esineitä myytäväksi, eikä kukaan tiedä, mistä ne ovat peräisin. Tavara menee kuitenkin usein kuin kuumille kiville, eikä kukaan kysele sen kummemmin kysymyksiä.
 
 * **Sosiaalinen yhteys toiseen roniniin:** Mikäli Ibonza heittää henkensä, kaikkien Korokon myymien esineiden hinta nousee 30% (vaarallisen työn lisä)
 
 * **Menneisyys:** Koroko on naispuolinen matkaileva kauppias, ja mukana seurassa, jossa käytännönläheinen vaihtotalous ja materiaalien pysyvä lainaaminen ovat arkinen työympäristö. Ibonza havaitsi Korokon ahdingon ja kutsui hänet mukaan joukkoon.
 
+#8. ronin
+**Nimi:** Ryuhou 
+
+* **Persoonallisuuden erityispiirre:** Pelokas
+
+* **Aseistus:** Katana
+
+* **Pelimekaaninen erikoisuus:** Voitettuaan ensimmäisen vastustajansa Ryuhoulla on mahdollisuus tehdä nelinkertainen määrä vahinkoa seuraavaan vastustajaansa.
+
+* **Sosiaalinen yhteys toiseen roniniin:**  Ryuhou nähdään joukon heikoimpana jäsenenä. Hänen heikko moraalinsa ja huolensa ryhmän toimintaan saa aikaan kiivaita kommentteja hänen kanssa kumppaneiltaan. Hänessä on kuitenkin selkeää potentiaalia taistelussa. Hänen kumppaninsa odottavat, että taisteluhenki tekisi hänestä myös henkisesti vahvan.
+
+
+* **Menneisyys:** Menetti perheensä vihaisen samurain ahneudelle. Ryuhou myöhemmin palveli uutta herraa mutta pakeni taistelukentältä tappion ollessa varma. Hän on jättänyt sukunsa nimen koska elää pelossa, että menneisyys vaarantaisi hänen tulevaisuutensa.
