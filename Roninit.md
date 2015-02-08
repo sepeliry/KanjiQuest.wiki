@@ -114,3 +114,45 @@
 
 
 * **Menneisyys:** Menetti perheensä vihaisen samurain ahneudelle. Ryuhou myöhemmin palveli uutta herraa mutta pakeni taistelukentältä tappion ollessa varma. Hän on jättänyt sukunsa nimen koska elää pelossa, että menneisyys vaarantaisi hänen tulevaisuutensa.
+
+#9. ronin
+**Nimi:** Quan Lin
+
+* **Persoonallisuuden erityispiirre:** Yltiöpositiivinen
+
+* **Aseistus:** Teräsviuhka
+
+* **Pelimekaaninen erikoisuus:** Kazeteki, myyttinen teräsviuhka, palaa Linin käteen aina sen jälkeen, kun se on heitetty. Sillä voi nostattaa alueelle Linin eteen sankkoja pölypilviä.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kaikki roninit saavat pysyvän lisän taisteluhenkilisääntymiinsä, mikäli Lin heittää henkensä.
+
+* **Menneisyys:** Lin löysi muinaisen viuhkan unohdetusta sepänpajasta ja liittyi anarkiseen roninseurueeseen, sillä heillä oli ajatuksia, käytännöllisyyttä ja toteutuskykyä näivettyneeltä ja umpimieliseltä tuntuvassa maailmassa.
+
+#10. ronin
+
+**Nimi:** Ichiro Kura
+
+* **Persoonallisuuden erityispiirre:** Verenhimoinen
+
+* **Aseistus:**  Keihäs
+
+* **Pelimekaaninen erikoisuus:** Iskee kaikkialle ympärilleen. Vihollisen tuhoaminen saa hänet nauramaan.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Mizumaru Ichin kilpailija niin asetaidoissa kuin sosiaalisissa tilanteissa.
+
+* **Menneisyys:** Ichiro elää taistelusta ja matkusti pitkään mestarinsa kanssa. Tämän jätettyä sotimisen mennäkseen naimisiin Ichiro palasi yksin taistelukentälle. Hän ei ole vielä kyllästynyt taisteluun eikä kykene näkemään järkeä mestarinsa päätöksessä mutta miettii kyllä usein, mitä sodan ulkopuolisella elämällä olisi hänelle tarjota.
+
+#11. ronin
+
+**Nimi:** Kajiura Kira
+
+* **Persoonallisuuden erityispiirre:** Viekas
+
+* **Aseistus:** Bokken
+
+* **Pelimekaaninen erikoisuus:** Taistelutyyli on erityisen puolustava, joten Kiralla on mahdollisuus refleksinomaisesti torjua iskuja.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kira pyrkii hämäämään ja häiritsemään muiden roninien henkistä tasapainoa. Hänen mielestään liika vakavuus tuo henkistä köyhyyttä. Ichiro Kura on Kiran erityinen kohde koska tämä on helppo saada henkisesti solmuun.
+
+
+* **Menneisyys:** Kira on varsin lahjakas ja aina saanut kokea perheen ja ystävien arvostusta ja ylistystä. Hän kuvittelee olevansa viekkaan kettuhengen lapsi.
