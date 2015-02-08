@@ -236,3 +236,31 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Vanhin joukon tarinankertoja, viihtyy kaikkien seurassa, mutta ei kenenkään erityisesti.
 
 * **Menneisyys:** Tokoyama on vanha soturien kouluttaja, ja sotaherransa kuoltua ollut vapaa mies. Hän piti vaeltavasta elämästä, jossa ei joutunut avuttomana ahdinkoon väkivaltaisessa ympäristössä, vaan pystyi tekemään asialle jotakin.
+
+#18. ronin
+
+**Nimi:** Muir
+
+* **Persoonallisuuden erityispiirre:** Kateellinen
+
+* **Aseistus:** Veitsi
+
+* **Pelimekaaninen erikoisuus:** Veitsi tekee myrkkyvahinkoa.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Heikkona ja katalana miehenä pidetty Muir ei nauti joukon arvostuksesta. Kuitenkin hänen henkinen vakaamuksensa on järkkymätön vaikka häntä fyysisesti koetellaankin.
+
+* **Menneisyys:** Muir kirottiin nuorena papin toimesta. Siitä lähtien hän on elänyt yhteisön hylkiönä. Hän on kuitenkin köyhyydestä ja yksinäisyydestä huolimatta pyrkinyt nostamaan asemaansa ja taistelee kohtaloaan vastaan. Hän ei kuitenkaan voi mitään kateudelleen joka muistuttaa häntä siitä että muilla on jotain enemmän.
+
+#19. ronin
+
+**Nimi:** Yuo Kazuki
+
+* **Persoonallisuuden erityispiirre:** Harras uskonmies.
+
+* **Aseistus:** Raskas hilpari
+
+* **Pelimekaaninen erikoisuus:** Hilparin iskulla on mahdollisuus tainnuttaa vihollinen.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kazuki uskoo henkiseen tasapainoon ja hyvien tekojen auttavan tuonpuoleisessa. Hän pyrkii valamaan tätä uskoa myös läheisiinsä. Hän nostaa hitaasti taisteluhenkeä lepäävien roninien keskuudessa, jos se on hyvin matalalla.
+
+* **Menneisyys:**  Nuoruudessaan Kazukilla oli toveri jonka kanssa hän oli kova kilpailija. He molemmat ottivat kilpailemisen erityisen raskaasti. Menetettyään ystävänsä sairauteen Kazuki tunsi itsensä tyhjäksi. Paikallisen temppelin pappi kuitenkin auttoi pojan löytämään uuden kutsumuksen elämässään.
