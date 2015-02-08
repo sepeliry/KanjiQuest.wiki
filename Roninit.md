@@ -59,3 +59,30 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Saa moraalibonuksen, jos Yokodama pääsee hengestään. Hän mekasti koko ajan.
 
 * **Menneisyys:** Hudaka liittyi roninien seurueeseen, jotta joku sekä hyötyisi hänen kyvystään taistella että vahtisi hänen untaan. Kotikylässään hän joutui jatkuvasti torkkuessaan käytännön pilojen ja varkauksien uhriksi, joten hän päätti lähteä.*
+
+# 5. ronin: 
+**Nimi:** Qui Takana
+
+* **Persoonallisuuden erityispiirre:** Vähemmän taistelija, enemmän analyyttinen työkalunkäyttäjä
+
+* **Aseistus:** Ruoska
+
+* **Pelimekaaninen erikoisuus:** Qui pystyy hyökätä ruoskallaan kolmen ruudun päähän ja poimia ruudussa olevia esineitä sen avulla.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Pitää Ichiä ja Hudoyamaa ystävinään ja menettää paljon taistelutahtoa, mikäli heille tapahtuu jotakin.  
+
+* **Menneisyys:** Takana liittyi joukkoon etsimään vaimoaan ja lastaan, sillä mikään taho ei halunnut auttaa häntä enää etsinnöissään.
+
+#7. Ronin
+**Nimi:** Tyaka Koroko
+
+* **Persoonallisuuden erityispiirre:** Hölmöjen hyödyntäjä
+
+* **Aseistus:** Kertakäyttöesineet
+
+* **Pelimekaaninen erikoisuus:** Kertakäyttöesineet tekevät kaksinkertaista vahinkoa Korokon käyttäminä
+
+* **Sosiaalinen yhteys toiseen roniniin:** Mikäli Ibonza heittää henkensä, kaikkien Korokon myymien esineiden hinta nousee 30% (vaarallisen työn lisä)
+
+* **Menneisyys:** Koroko on naispuolinen matkaileva kauppias, ja mukana seurassa, jossa käytännönläheinen vaihtotalous ja materiaalien pysyvä lainaaminen ovat arkinen työympäristö. Ibonza havaitsi Korokon ahdingon ja kutsui hänet mukaan joukkoon.
+
