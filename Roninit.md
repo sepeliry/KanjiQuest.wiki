@@ -156,3 +156,30 @@
 
 
 * **Menneisyys:** Kira on varsin lahjakas ja aina saanut kokea perheen ja ystävien arvostusta ja ylistystä. Hän kuvittelee olevansa viekkaan kettuhengen lapsi.
+
+# 12. ronin
+**Nimi:** Mitsuo 
+
+* **Persoonallisuuden erityispiirre:** Laiska
+
+* **Aseistus:** Sai
+
+* **Pelimekaaninen erikoisuus:** Mitsuo saattaa salakavalasti iskeä myös toista vihollista vaikka tämä olisi kaukana roninista.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Hudakan hyvä ystävä ja tämän unen vartija.
+
+* **Menneisyys:** Mitsuo piilottelee menneisyyttään salamurhaajana. Hän on liittynyt joukkoon kääntääkseen uuden lehden elämässään ja saadakseen paremman kohtelun tuonpuoleisessa.
+
+#13. ronin
+
+**Nimi:** Mita Osamu
+
+* **Persoonallisuuden erityispiirre:** Kostonhimoinen
+
+* **Aseistus:** Judo
+
+* **Pelimekaaninen erikoisuus:** Osamu paranee aina hieman voitettuaan vihollisensa.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Osamu on suorasanainen ja yleensä kertoo kanssa ystävilleen suoraan näiden heikkouksista. Toivoen että nämä osaisivat parantaa taitojaan ja kehittyä.
+
+* **Menneisyys:** Murhe ja suru on sokaissut hänet ja jatkuva sodan pyörre on tehnyt Osamusta vain aaveen hänen entisestä elämästään. Nyt hän vaeltaa maanpäällä kostonhimoisena ja soturina joka odottaa loppuaan.
