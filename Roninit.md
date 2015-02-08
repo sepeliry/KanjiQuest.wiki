@@ -182,4 +182,57 @@
 
 * **Sosiaalinen yhteys toiseen roniniin:** Osamu on suorasanainen ja yleensä kertoo kanssa ystävilleen suoraan näiden heikkouksista. Toivoen että nämä osaisivat parantaa taitojaan ja kehittyä.
 
-* **Menneisyys:** Murhe ja suru on sokaissut hänet ja jatkuva sodan pyörre on tehnyt Osamusta vain aaveen hänen entisestä elämästään. Nyt hän vaeltaa maanpäällä kostonhimoisena ja soturina joka odottaa loppuaan.
+* **Menneisyys:** Murhe ja suru on sokaissut hänet, ja jatkuva sodan pyörre on tehnyt Osamusta vain aaveen hänen entisestä elämästään. Nyt hän vaeltaa maan päällä kostonhimoisena soturina joka odottaa loppuaan.
+
+#14. ronin
+**Nimi:** Usajara Naga
+
+* **Persoonallisuuden erityispiirre:** Uhkapeluri
+
+* **Aseistus:** Heittopommit
+
+* **Pelimekaaninen erikoisuus:** Nagan pommit ovat hyvin tehokkaita, mutta jokaisella pommilla on 1.3% mahdollisuus räjähtää käteen. Pommien määrä kasvaa tasaisesti, kun Kurui on vankkureissa.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kurui valmistaa Nagan pommit, ja hän menettää pääasiallisen taistelukykynsä mutta saa valtavan määrän taisteluhenkeä, mikäli pommit loppuvat.
+
+* **Menneisyys:** Naga ja Kurui hylkäsivät yhteisön, joka ei halunnut ottaa vastaan ruudin synnyttämiä mahdollisuuksia. He liittyivät joukkoon, sillä pommitkin loppuvat aikanaan, eikä heillä ole muita suuria taistelutaitoja niiden ulkopuolella.
+
+#15. ronin
+**Nimi:** Kai Kotaro
+
+* **Persoonallisuuden erityispiirre:** Vaitonainen
+
+* **Aseistus:** Massiivinen heittotähti
+
+* **Pelimekaaninen erikoisuus:** Kotaron vahingoittaminen on toisinaan petollista sillä hyökkääjä ottaa itse osan tekemästään vahingosta.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Hyvä suhde kaikkiin ronineihin joskin hän on vähäpuheinen.
+
+* **Menneisyys:** Kotaro peittää kasvonsa punaisella huivilla eikä ole paljastanut menneisyyttään muille ronineille. Hän on kuitenkin hyvin vakuuttava puheissaan eikä kukaan kyseenalaista hänen lojaalisuuttaan.
+
+#16. ronin
+**Nimi:** Arak Takami
+
+* **Persoonallisuuden erityispiirre:** Kiivas
+
+* **Aseistus:** Pitkäjousi
+
+* **Pelimekaaninen erikoisuus:** Seinästä kimpoavat nuolet.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kiivas väittelypari Kira Kajiuran kanssa. Hän ei tiettävästi hyväksy tämän avointa ja rentoa elämäntyyliä. 
+
+* **Menneisyys:** Elämän kovettama ja pettymysten haavoittama mies. Takamia riivaa epäluottamus mikä ajaa hänet kyseenalaistamaan ja osoittamaan epäluottamustaan läheisiinsä.
+
+#17. ronin
+
+**Nimi:** Fuujin Tokoyama 
+
+* **Persoonallisuuden erityispiirre:** Leppoisa
+
+* **Aseistus:** Bo
+
+* **Pelimekaaninen erikoisuus:** Niin kauan kuin Tokoyama on hengissä, kaikki kolaukset taisteluhenkeen ovat hieman pienempiä. Hän on taistelussa heikko, mutta jokainen voitto antaa tavallista enemmän taisteluhenkeä muille ronineille.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Vanhin joukon tarinankertoja, viihtyy kaikkien seurassa, mutta ei kenenkään erityisesti.
+
+* **Menneisyys:** Tokoyama on vanha soturien kouluttaja, ja sotaherransa kuoltua ollut vapaa mies. Hän piti vaeltavasta elämästä, jossa ei joutunut avuttomana ahdinkoon väkivaltaisessa ympäristössä, vaan pystyi tekemään asialle jotakin.
