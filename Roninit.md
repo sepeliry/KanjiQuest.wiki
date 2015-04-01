@@ -264,3 +264,46 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Kazuki uskoo henkiseen tasapainoon ja hyvien tekojen auttavan tuonpuoleisessa. Hän pyrkii valamaan tätä uskoa myös läheisiinsä. Hän nostaa hitaasti taisteluhenkeä lepäävien roninien keskuudessa, jos se on hyvin matalalla.
 
 * **Menneisyys:**  Nuoruudessaan Kazukilla oli toveri jonka kanssa hän oli kova kilpailija. He molemmat ottivat kilpailemisen erityisen raskaasti. Menetettyään ystävänsä sairauteen Kazuki tunsi itsensä tyhjäksi. Paikallisen temppelin pappi kuitenkin auttoi pojan löytämään uuden kutsumuksen elämässään.
+
+
+#20. ronin
+
+**Nimi:** Horibe Yasubei
+
+* **Persoonallisuuden erityispiirre:** Uskoo olevansa ainoa todellinen ronin.
+
+* **Aseistus:** Suuri puuvasara
+
+* **Pelimekaaninen erikoisuus:** Horibe pystyy tuhoamaan kaikki tuhoutuvat esteet yhdellä iskulla.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Horibe uskoo, että kaikki hänen ympärillään ovat vain harhakuvia.
+
+* **Menneisyys:** Horibe puolusti kunniallisesti dojoaan ja surmasi kaksintaisteluissa kolme miestä.
+
+#21. ronin
+
+**Nimi:** Sitting Kitsune
+
+* **Persoonallisuuden erityispiirre:** Puoliksi samurai, puoliksi intiaani.
+
+* **Aseistus:** Dual wield: Katana ja Tomahawk
+
+* **Pelimekaaninen erikoisuus:** Sitting Kitsune on järkevä ja lojaali. Hän ei tee seppukua tai lähde pakoon, jos Tokoyama pysyy hengissä.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Mikäli Tokoyama kuolee, Sitting Kitsune lähtee kotiin.
+
+* **Menneisyys:** Sitting Kitsune oli heimonsa shamaani, kunnes joutui henkivelkaan Tokoyamalle. 
+
+#22. ronin
+
+**Nimi:** 
+
+* **Persoonallisuuden erityispiirre:** 
+
+* **Aseistus:** 
+
+* **Pelimekaaninen erikoisuus:** 
+
+* **Sosiaalinen yhteys toiseen roniniin:** 
+
+* **Menneisyys:** 
