@@ -296,14 +296,14 @@
 
 #22. ronin
 
-**Nimi:** 
+**Nimi:** Taka Kagekatsu
 
 * **Persoonallisuuden erityispiirre:** 
 
-* **Aseistus:** 
+* **Aseistus:** Heittelee vastustajia maagisilla jäisillä neuloilla
 
-* **Pelimekaaninen erikoisuus:** 
+* **Pelimekaaninen erikoisuus:** Osaa luoda valitsemaansa ruutuun magian avulla pysyvän kivisen seinän, jota ei kuitenkaan osaa rikkoa.
 
-* **Sosiaalinen yhteys toiseen roniniin:** 
+* **Sosiaalinen yhteys toiseen roniniin:** Taka Kagekatsu on toiminut oppi-isänä Quan Linille. Quanin menettäminen nostaa Kagekatsun suureen raivoon, hänen taisteluhenkensä nousee väliaikaisesti valtavasti.
 
-* **Menneisyys:** 
+* **Menneisyys:** on Shugenja, jota esi-isien henget (tai mahdollisesti jäynää tekevät teologikollegat) vaativat matkustamaan maailman ääriin.
