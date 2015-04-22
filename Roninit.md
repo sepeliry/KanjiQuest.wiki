@@ -307,3 +307,31 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Taka Kagekatsu on toiminut oppi-isänä Quan Linille. Quanin menettäminen nostaa Kagekatsun suureen raivoon, hänen taisteluhenkensä nousee väliaikaisesti valtavasti.
 
 * **Menneisyys:** on Shugenja, jota esi-isien henget (tai mahdollisesti jäynää tekevät teologikollegat) vaativat matkustamaan maailman ääriin.
+
+#23. ronin
+
+**Nimi:** Fuuma Wudu
+
+* **Persoonallisuuden erityispiirre:** Fuuma on aina raivoissaan!
+
+* **Aseistus:** Suuri teräshansikas
+
+* **Pelimekaaninen erikoisuus:** Fuuma lyö voimakkaasti ja nopeasti, mutta on liian vihainen käyttääkseen muita esineitä kuin pelihahmon vaihtoon tarkoitettua juoniesinettä.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Fuuma on vihainen kaikille muille ronineille, mutta vihaisempi heidän yhteisille vihollisilleen. Näitä vihollisia on siis löydyttävä varsin usein.
+
+* **Menneisyys:** Fuuman lemmikkiapina Oba kuoli traagisesti tulipalossa, ja siitä asti Oba on aina ilmestynyt painajaisena Fuumalle ja puukottanut hänet hengiltä.
+
+#24. ronin
+
+**Nimi:** Pooka Hukugara
+
+* **Persoonallisuuden erityispiirre:** Pooka on rauhallinen persoona, joka kuitenkin karkuun juostessaan rallattaa ja solvaa vihollisiaan.
+
+* **Aseistus:** Kaltropit
+
+* **Pelimekaaninen erikoisuus:** Pooka osaa juosta kattoa pitkin suoria matkoja
+
+* **Sosiaalinen yhteys toiseen roniniin:** Mita Osamu juoksi kerran Pookan caltroppiin, ja Pooka on ollut mukana siitä lähtien, joko ammattitaitonsa vuoksi tai siitä syystä, että Mita uhkasi polttaa hänen kylänsä, jos hän ei rampauttaisi ainakin tuhatta ja yhtä roninien vihollisista.
+
+* **Menneisyys:** Pooka Hukugara joutui pakenemaan kotoaan tsunamin vuoksi ja juurettomana löysi uuden kylän, jossa elää, kunnes kohtaaminen Osamun kanssa tapahtui.
