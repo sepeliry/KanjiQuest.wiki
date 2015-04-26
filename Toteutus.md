@@ -9,25 +9,6 @@
 **HUOM! Siirretty KanjiQuest repositoryn issueträkkeriin**
 https://github.com/sepeliry/KanjiQuest/issues
 
-1. ~~Pelimoottorin ja toteutustekniikan valinta (kaikki)~~
-1. ~~Lyhyt työkalukoulutus (kaikki)~~
-1. ~~Tallennuspaikoista, tiedostorakenteesta ym. sopiminen (kaikki)~~
-1. ~~Peruselementtien kanji-merkit ja niiden värit (portaat, ronin, polku, puu ym. -> kaikki)~~
-1. ~~Kentän lataus tiedostosta (SWA+C1 & C3+W2)~~
-1. ~~Numeronäppäimiöstöllä/hiirellä liikuteltava pelaaja (C1)~~
-1. ~~Merkkien selitykset kun osoittimen vie päälle (Look-toiminto, C2).~~
-1. ~~Roninin perustoiminnot = hyökkääminen, poimiminen, portaiden laskeutuminen ym. (C1+C2+W1)~~
-1. ~~Näyttö Roninin ominaisuuksille (SWA+C2+W1)~~
-1. ~~Viholliset, jotka hortoilevat, hyökkäävät jne. eli yksinkertainen tekoäly (SWA+C1 & C3+W1)~~
-1. ~~Keskustelusysteemi vihollisten kanssa (SWA+C1+C2+C3+W1)~~
-1. ~~Roninin vaihtomekanismi (tässä vaiheessa melkein valmiina vähintään 10 roninia, C1+C2+W1)~~
-1. ~~Inventaario ja sen käsittely (SWA+C1+C2)~~
-1. ~~Roninien erikoistoiminnot, jousella ampuminen, juo, syö, lue, lepää ym. (SWA+C1+C2+W1)~~
-1. ~~Satunnaiskenttägenerattori (simppeli riittää alkuun, C1+C3+W2)~~
-1. ~~Kentistä (kerroksesta) toiseen siirtyminen tarinan mukaisesti (C1+C3+W2)~~
-1. ~~Pelitestaus, tasapainotus, pelitilanteen tallennus/lataus, alkuvalikot (kaikki)~~
-1. ~~Julkaisu, ansaintamallit ym. (kaikki, erit. PR)~~
-
 Sitten lisätehtävät:
 
 1. Kehittyneempi tavoitteellinen tekoäly taitavammille ja vaarallisemmille vihollisille (C1+W1+W2)
@@ -56,7 +37,7 @@ Enginen valinnassa huomioitava:
 * Esine-editori ja tiedostomuoto
 
 ## Sisällö
-* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin.
+* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin. -> [Roninit]
 * vihollistyypit (kuvaukset, ym.)
 * päävihollisen tarina, tausta, eritysipiirteet, vaikuttimet ym.
 * hakemisto merkeille ja niiden merkityksille.
