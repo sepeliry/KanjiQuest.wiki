@@ -37,16 +37,17 @@ Enginen valinnassa huomioitava:
 * Esine-editori ja tiedostomuoto
 
 ## Sisällö
-* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin. -> [Roninit](Roninit)
-* vihollistyypit (kuvaukset, ym.)
-* päävihollisen tarina, tausta, eritysipiirteet, vaikuttimet ym.
-* hakemisto merkeille ja niiden merkityksille.
+* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin. -> [Roninit](Roninit), [Aseet](Lista-roninien-aseista)
+* vihollistyypit (kuvaukset, ym.) -> [Viholliset](Lista-vihollisista)
+* päävihollisen tarina, tausta, eritysipiirteet, vaikuttimet ym. [Pelikäsikirjoitus](Pelikäsikirjoitus)
+* hakemisto merkeille ja niiden merkityksille. -> [Lista merkeistä](Lista-kirjoitusmerkeista)
  * mielellään 1001 yleisimmän joukosta
  * lista asioista, joille tarvitaan nimi
  * voidaan generoida kartoista, hahmo ja esinelistoista
-* kartta kartanon ensimmäisestä kerroksesta (josta käynti alas)
-* valmiskarttoja / karttaesimerkkejä muutamasta ensimmäisestä kellarikerroksesta
-* esinelista (aseet, panssarit, sakepullot, kirjat (esim. Sun Tzu) ym. mitä voidaan keksiä japanikulttuurista.
+* valmiskartat [Kartat](Lista-kartoista)
+ * kartta kartanon ensimmäisestä kerroksesta (josta käynti alas)
+ * valmiskarttoja / karttaesimerkkejä muutamasta ensimmäisestä kellarikerroksesta
+* esinelista (aseet, panssarit, sakepullot, kirjat (esim. Sun Tzu) ym. mitä voidaan keksiä japanikulttuurista. -> [Esineet](Lista-esineista)
 
 ## Assetit
 * Äänitehosteet
