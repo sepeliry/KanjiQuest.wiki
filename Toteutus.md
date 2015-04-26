@@ -37,7 +37,7 @@ Enginen valinnassa huomioitava:
 * Esine-editori ja tiedostomuoto
 
 ## Sisällö
-* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin. -> [Roninit]
+* 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre. Vaikka 10 ensin. -> [Roninit](Roninit)
 * vihollistyypit (kuvaukset, ym.)
 * päävihollisen tarina, tausta, eritysipiirteet, vaikuttimet ym.
 * hakemisto merkeille ja niiden merkityksille.
