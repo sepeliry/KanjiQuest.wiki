@@ -349,3 +349,17 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Kun Reka tutustui Yuo Kazukiin ja kuuli hänen olevan roninien joukossa, hänelle syntyi luottamus ja kalanmyyntisuhde joukkoon. Jos Reka kuolee, Moraali laskee hieman tavallista enemmän, koska nyt joku vähemmän innokas pääsee kalahommiin.
 
 * **Menneisyys:** Reka Ikohara on kotoisin Sahalinin saarelta, jossa hän toimi kalastajana. Paikallinen hallinto alkoi verottaa ja häiritä hänen elinkeinoaan armottomasti, joten hän vaihtoi saarta. Meren ylitettyään hän lyöttäytyi roninien seuraan kalastamaan heille ruokaa ja hakkaamaan huono-onnisia uhreja aseeksi muutetulla onkivavallaan.
+
+#26. ronin
+
+**Nimi:** Bogo Tukamaru
+
+* **Persoonallisuuden erityispiirre:** Toiveikas
+
+* **Aseistus:** Piikkileka
+
+* **Pelimekaaninen erikoisuus:** Bogo näkee seinien läpi kahden ruudun syvyyteen.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Tyaka Koroko rekrytoi Bogon roninien joukkoon ja on katunut päätöstä tarpeeksi, että on ymmärtänyt olevansa olosuhteiden loukussa. Hänen taisteluhenkensä nousee, jos Tyaka kaatuu.
+
+* **Menneisyys:** Bogo ei ymmärtänyt kulkurielämän vaarallisuutta ja liittyi roninien seuraan, nykyään hän ei tekisi samaa siirtoa.
