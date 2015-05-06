@@ -335,3 +335,17 @@
 * **Sosiaalinen yhteys toiseen roniniin:** Mita Osamu juoksi kerran Pookan caltroppiin, ja Pooka on ollut mukana siitä lähtien, joko ammattitaitonsa vuoksi tai siitä syystä, että Mita uhkasi polttaa hänen kylänsä, jos hän ei rampauttaisi ainakin tuhatta ja yhtä roninien vihollisista.
 
 * **Menneisyys:** Pooka Hukugara joutui pakenemaan kotoaan tsunamin vuoksi ja juurettomana löysi uuden kylän, jossa elää, kunnes kohtaaminen Osamun kanssa tapahtui.
+
+#25. ronin
+
+**Nimi:** Reka Ikohara
+
+* **Persoonallisuuden erityispiirre:** Hyväntuulinen
+
+* **Aseistus:** Onkivapakeihäs
+
+* **Pelimekaaninen erikoisuus:** Reka pystyy kalastaa veden ääreltä ruokaa. Kalaa löytyy joskus yllättävistä paikoista.
+
+* **Sosiaalinen yhteys toiseen roniniin:** Kun Reka tutustui Yuo Kazukiin ja kuuli hänen olevan roninien joukossa, hänelle syntyi luottamus ja kalanmyyntisuhde joukkoon. Jos Reka kuolee, Moraali laskee hieman tavallista enemmän, koska nyt joku vähemmän innokas pääsee kalahommiin.
+
+* **Menneisyys:** Reka Ikohara on kotoisin Sahalinin saarelta, jossa hän toimi kalastajana. Paikallinen hallinto alkoi verottaa ja häiritä hänen elinkeinoaan armottomasti, joten hän vaihtoi saarta. Meren ylitettyään hän lyöttäytyi roninien seuraan kalastamaan heille ruokaa ja hakkaamaan huono-onnisia uhreja aseeksi muutetulla onkivavallaan.
